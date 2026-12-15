@@ -1,7 +1,7 @@
 repos:
   # Hooks that are run everywhere
   - repo: https://github.com/biomejs/pre-commit
-    rev: v2.6.9
+    rev: v2.6.10
     hooks:
       - id: biome-format
         groups: [format]
@@ -15,7 +15,7 @@ repos:
         exclude: *template
   # Hooks that are run for scripts
   - repo: https://github.com/tox-dev/pyproject-fmt
-    rev: v2.31.3
+    rev: v2.31.4
     hooks:
       - id: pyproject-fmt
         files: ^scripts/pyproject\.toml$
