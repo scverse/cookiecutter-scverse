@@ -6,7 +6,7 @@ repos:
       - id: biome-format
         groups: [format]
   - repo: https://github.com/jolars/panache-pre-commit
-    rev: v3.20.1
+    rev: v3.21.1
     hooks:
       - id: panache-format
         exclude: &template ^\{\{cookiecutter\.project_name\}\}/ # template has its own panache config and hooks
@@ -15,13 +15,13 @@ repos:
         exclude: *template
   # Hooks that are run for scripts
   - repo: https://github.com/tox-dev/pyproject-fmt
-    rev: v2.31.4
+    rev: v2.31.6
     hooks:
       - id: pyproject-fmt
         files: ^scripts/pyproject\.toml$
         groups: [format]
   - repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: v0.17.7
+    rev: v0.17.8
     hooks:
       - id: ruff-check
         args: [--fix, --exit-non-zero-on-fix]
